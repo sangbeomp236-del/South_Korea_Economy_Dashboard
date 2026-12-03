@@ -1,7 +1,7 @@
 {
   "success": true,
-  "started_utc": "2026-12-02T10:58:00.562687+00:00",
-  "finished_utc": "2026-12-02T10:58:09.354014+00:00",
+  "started_utc": "2026-12-03T15:06:32.445721+00:00",
+  "finished_utc": "2026-12-03T15:06:40.982789+00:00",
   "series": {
     "gdp": {
       "ok": true,
@@ -11,9 +11,9 @@
     },
     "fx": {
       "ok": true,
-      "rows": 322,
-      "latest_period": "2026-10",
-      "latest_value": 1335.266738
+      "rows": 323,
+      "latest_period": "2026-11",
+      "latest_value": 1330.888563
     },
     "reer": {
       "ok": true,
@@ -29,8 +29,8 @@
     },
     "us_policy": {
       "ok": true,
-      "rows": 322,
-      "latest_period": "2026-10",
+      "rows": 323,
+      "latest_period": "2026-11",
       "latest_value": 3.875
     },
     "credit_gap": {
