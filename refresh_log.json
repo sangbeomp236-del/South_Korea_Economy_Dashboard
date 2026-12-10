@@ -1,13 +1,13 @@
 {
   "success": true,
-  "started_utc": "2026-12-08T23:36:54.756052+00:00",
-  "finished_utc": "2026-12-08T23:37:00.521537+00:00",
+  "started_utc": "2026-12-10T03:13:24.363549+00:00",
+  "finished_utc": "2026-12-10T03:13:30.667110+00:00",
   "series": {
     "gdp": {
       "ok": true,
       "rows": 107,
       "latest_period": "2026-Q3",
-      "latest_value": 0.968100415
+      "latest_value": 1.061393241
     },
     "fx": {
       "ok": true,
