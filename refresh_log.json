@@ -1,7 +1,7 @@
 {
   "success": true,
-  "started_utc": "2026-12-16T21:09:18.339047+00:00",
-  "finished_utc": "2026-12-16T21:09:26.634259+00:00",
+  "started_utc": "2026-12-17T17:56:48.979493+00:00",
+  "finished_utc": "2026-12-17T17:56:53.700154+00:00",
   "series": {
     "gdp": {
       "ok": true,
@@ -17,9 +17,9 @@
     },
     "reer": {
       "ok": true,
-      "rows": 322,
-      "latest_period": "2026-10",
-      "latest_value": 95.05
+      "rows": 323,
+      "latest_period": "2026-11",
+      "latest_value": 95.09
     },
     "kr_policy": {
       "ok": true,
